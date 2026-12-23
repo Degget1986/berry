@@ -25204,14 +25204,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["handlebars", [
-        ["npm:4.7.3", {
-          "packageLocation": "./.yarn/cache/handlebars-npm-4.7.3-b8cac58784-8a70c004e9.zip/node_modules/handlebars/",
+        ["npm:4.7.10", {
+          "packageLocation": "./.yarn/cache/handlebars-npm-4.7.10-2577c6a17a-4f5a03912f.zip/node_modules/handlebars/",
           "packageDependencies": [
-            ["handlebars", "npm:4.7.3"],
+            ["handlebars", "npm:4.7.10"],
+            ["minimist", "npm:1.2.8"],
             ["neo-async", "npm:2.6.2"],
-            ["optimist", "npm:0.6.1"],
             ["source-map", "npm:0.6.1"],
-            ["uglify-js", "npm:3.4.9"]
+            ["uglify-js", "npm:3.4.9"],
+            ["wordwrap", "npm:1.0.0"]
           ],
           "linkType": "HARD",
         }]
@@ -30235,6 +30236,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["minimist", "npm:1.2.5"]
           ],
           "linkType": "HARD",
+        }],
+        ["npm:1.2.8", {
+          "packageLocation": "./.yarn/cache/minimist-npm-1.2.8-d7af7b1dce-75a6d645fb.zip/node_modules/minimist/",
+          "packageDependencies": [
+            ["minimist", "npm:1.2.8"]
+          ],
+          "linkType": "HARD",
         }]
       ]],
       ["minipass", [
@@ -31369,17 +31377,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [
             ["opn", "npm:5.5.0"],
             ["is-wsl", "npm:1.1.0"]
-          ],
-          "linkType": "HARD",
-        }]
-      ]],
-      ["optimist", [
-        ["npm:0.6.1", {
-          "packageLocation": "./.yarn/cache/optimist-npm-0.6.1-b1b5ef4c06-191ab2b119.zip/node_modules/optimist/",
-          "packageDependencies": [
-            ["optimist", "npm:0.6.1"],
-            ["minimist", "npm:0.0.8"],
-            ["wordwrap", "npm:0.0.3"]
           ],
           "linkType": "HARD",
         }]
@@ -39034,7 +39031,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/typedoc-plugin-yarn", null],
             ["@types/typescript", null],
             ["fs-extra", "npm:8.1.0"],
-            ["handlebars", "npm:4.7.3"],
+            ["handlebars", "npm:4.7.10"],
             ["highlight.js", "npm:9.18.1"],
             ["lodash", "npm:4.17.21"],
             ["marked", "npm:0.8.1"],
@@ -39069,7 +39066,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/typedoc-plugin-yarn", null],
             ["@types/typescript", null],
             ["fs-extra", "npm:8.1.0"],
-            ["handlebars", "npm:4.7.3"],
+            ["handlebars", "npm:4.7.10"],
             ["highlight.js", "npm:9.18.1"],
             ["lodash", "npm:4.17.21"],
             ["marked", "npm:0.8.1"],
@@ -39103,7 +39100,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/typedoc-neo-theme", null],
             ["@types/typedoc-plugin-yarn", null],
             ["fs-extra", "npm:8.1.0"],
-            ["handlebars", "npm:4.7.3"],
+            ["handlebars", "npm:4.7.10"],
             ["highlight.js", "npm:9.18.1"],
             ["lodash", "npm:4.17.21"],
             ["marked", "npm:0.8.1"],
@@ -40888,10 +40885,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["wordwrap", [
-        ["npm:0.0.3", {
-          "packageLocation": "./.yarn/cache/wordwrap-npm-0.0.3-ab90803074-dfc2d3512e.zip/node_modules/wordwrap/",
+        ["npm:1.0.0", {
+          "packageLocation": "./.yarn/cache/wordwrap-npm-1.0.0-ae57a645e8-2a44b27881.zip/node_modules/wordwrap/",
           "packageDependencies": [
-            ["wordwrap", "npm:0.0.3"]
+            ["wordwrap", "npm:1.0.0"]
           ],
           "linkType": "HARD",
         }]
