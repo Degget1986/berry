@@ -5256,6 +5256,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@hapi/hoek", "npm:9.2.0"]
           ],
           "linkType": "HARD",
+        }],
+        ["npm:9.3.0", {
+          "packageLocation": "./.yarn/cache/@hapi-hoek-npm-9.3.0-447eb8d274-4771c7a776.zip/node_modules/@hapi/hoek/",
+          "packageDependencies": [
+            ["@hapi/hoek", "npm:9.3.0"]
+          ],
+          "linkType": "HARD",
         }]
       ]],
       ["@hapi/joi", [
@@ -5280,10 +5287,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],
           "linkType": "HARD",
         }],
-        ["npm:5.0.0", {
-          "packageLocation": "./.yarn/cache/@hapi-topo-npm-5.0.0-2bfaee40f2-8aa81f7169.zip/node_modules/@hapi/topo/",
+        ["npm:5.1.0", {
+          "packageLocation": "./.yarn/cache/@hapi-topo-npm-5.1.0-5e0b776809-604dfd5dde.zip/node_modules/@hapi/topo/",
           "packageDependencies": [
-            ["@hapi/topo", "npm:5.0.0"],
+            ["@hapi/topo", "npm:5.1.0"],
             ["@hapi/hoek", "npm:9.2.0"]
           ],
           "linkType": "HARD",
@@ -7480,20 +7487,20 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["@sideway/address", [
-        ["npm:4.1.2", {
-          "packageLocation": "./.yarn/cache/@sideway-address-npm-4.1.2-5e0aba9016-1e4910f7b3.zip/node_modules/@sideway/address/",
+        ["npm:4.1.5", {
+          "packageLocation": "./.yarn/cache/@sideway-address-npm-4.1.5-a3852745c8-3e3ea0f00b.zip/node_modules/@sideway/address/",
           "packageDependencies": [
-            ["@sideway/address", "npm:4.1.2"],
+            ["@sideway/address", "npm:4.1.5"],
             ["@hapi/hoek", "npm:9.2.0"]
           ],
           "linkType": "HARD",
         }]
       ]],
       ["@sideway/formula", [
-        ["npm:3.0.0", {
-          "packageLocation": "./.yarn/cache/@sideway-formula-npm-3.0.0-8688cb96b6-8ae26a0ed6.zip/node_modules/@sideway/formula/",
+        ["npm:3.0.1", {
+          "packageLocation": "./.yarn/cache/@sideway-formula-npm-3.0.1-ee371b2ddf-e4beeebc9d.zip/node_modules/@sideway/formula/",
           "packageDependencies": [
-            ["@sideway/formula", "npm:3.0.0"]
+            ["@sideway/formula", "npm:3.0.1"]
           ],
           "linkType": "HARD",
         }]
@@ -23487,7 +23494,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["is-relative", "npm:1.0.0"],
             ["is-relative-url", "npm:3.0.0"],
             ["jest-worker", "npm:24.9.0"],
-            ["joi", "npm:17.4.0"],
+            ["joi", "npm:17.13.9"],
             ["json-loader", "npm:0.5.7"],
             ["json-stringify-safe", "npm:5.0.1"],
             ["latest-version", "npm:5.1.0"],
@@ -23604,7 +23611,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["gatsby-telemetry", "npm:2.7.0"],
             ["hosted-git-info", "npm:3.0.8"],
             ["is-valid-path", "npm:0.1.1"],
-            ["joi", "npm:17.4.0"],
+            ["joi", "npm:17.13.9"],
             ["lodash", "npm:4.17.21"],
             ["meant", "npm:1.0.3"],
             ["node-fetch", "npm:2.6.1"],
@@ -24112,7 +24119,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/runtime", "npm:7.15.4"],
             ["@types/gatsby", null],
             ["gatsby", "virtual:118b26a6cee620b5aa3e7e8d8b8e34cd9e486f75b92701001168da9be550fadd8c9d9b12643c642e2d528c2624fd8fe7e128eec9d715340efac44400432a0e0c#npm:3.7.0"],
-            ["joi", "npm:17.4.0"]
+            ["joi", "npm:17.13.9"]
           ],
           "packagePeers": [
             "@types/gatsby",
@@ -28081,14 +28088,14 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["joi", [
-        ["npm:17.4.0", {
-          "packageLocation": "./.yarn/cache/joi-npm-17.4.0-cfd6f2d54c-c293bb7f12.zip/node_modules/joi/",
+        ["npm:17.13.9", {
+          "packageLocation": "./.yarn/cache/joi-npm-17.13.9-0c60e283b0-4beeaa7e3b.zip/node_modules/joi/",
           "packageDependencies": [
-            ["joi", "npm:17.4.0"],
-            ["@hapi/hoek", "npm:9.2.0"],
-            ["@hapi/topo", "npm:5.0.0"],
-            ["@sideway/address", "npm:4.1.2"],
-            ["@sideway/formula", "npm:3.0.0"],
+            ["joi", "npm:17.13.9"],
+            ["@hapi/hoek", "npm:9.3.0"],
+            ["@hapi/topo", "npm:5.1.0"],
+            ["@sideway/address", "npm:4.1.5"],
+            ["@sideway/formula", "npm:3.0.1"],
             ["@sideway/pinpoint", "npm:2.0.0"]
           ],
           "linkType": "HARD",
