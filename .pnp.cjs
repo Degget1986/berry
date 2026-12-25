@@ -19807,15 +19807,6 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD",
         }]
       ]],
-      ["cssesc", [
-        ["npm:3.0.0", {
-          "packageLocation": "./.yarn/cache/cssesc-npm-3.0.0-15ec56f86f-f8c4ababff.zip/node_modules/cssesc/",
-          "packageDependencies": [
-            ["cssesc", "npm:3.0.0"]
-          ],
-          "linkType": "HARD",
-        }]
-      ]],
       ["cssfilter", [
         ["npm:0.0.10", {
           "packageLocation": "./.yarn/cache/cssfilter-npm-0.0.10-28e06ce546-bc2c52bbb3.zip/node_modules/cssfilter/",
@@ -32653,7 +32644,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["postcss-calc", "virtual:42ec89271ab8d712fd76d7470695bbd2aa5c873a48885125a0550106f2e714c62917bb80d69b3668bb6457f7a3f7b0bf598abb93ca1cc39ba10342680558c4e2#npm:8.0.0"],
             ["@types/postcss", null],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"],
+            ["postcss-selector-parser", "npm:6.1.6"],
             ["postcss-value-parser", "npm:4.1.0"]
           ],
           "packagePeers": [
@@ -32893,7 +32884,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["caniuse-api", "npm:3.0.0"],
             ["cssnano-utils", "virtual:42ec89271ab8d712fd76d7470695bbd2aa5c873a48885125a0550106f2e714c62917bb80d69b3668bb6457f7a3f7b0bf598abb93ca1cc39ba10342680558c4e2#npm:2.0.1"],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"],
+            ["postcss-selector-parser", "npm:6.1.6"],
             ["vendors", "npm:1.0.4"]
           ],
           "packagePeers": [
@@ -32993,7 +32984,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/postcss", null],
             ["alphanum-sort", "npm:1.0.2"],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"]
+            ["postcss-selector-parser", "npm:6.1.6"]
           ],
           "packagePeers": [
             "@types/postcss",
@@ -33039,7 +33030,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/postcss", null],
             ["icss-utils", "virtual:3dcc73795ea8d59ba27e6fc30a6cef34253abadae29fa3a2368e0636ba0b2f41e4ebc2396e63550b242a477208c3dc604422481d7cd16c3ca32aaa1db1c58f61#npm:5.1.0"],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"],
+            ["postcss-selector-parser", "npm:6.1.6"],
             ["postcss-value-parser", "npm:4.1.0"]
           ],
           "packagePeers": [
@@ -33063,7 +33054,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["postcss-modules-scope", "virtual:3dcc73795ea8d59ba27e6fc30a6cef34253abadae29fa3a2368e0636ba0b2f41e4ebc2396e63550b242a477208c3dc604422481d7cd16c3ca32aaa1db1c58f61#npm:3.0.0"],
             ["@types/postcss", null],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"]
+            ["postcss-selector-parser", "npm:6.1.6"]
           ],
           "packagePeers": [
             "@types/postcss",
@@ -33380,11 +33371,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["postcss-selector-parser", [
-        ["npm:6.0.6", {
-          "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.0.6-4df491c1e3-3602758798.zip/node_modules/postcss-selector-parser/",
+        ["npm:6.1.6", {
+          "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.1.6-319565d880-a2adb45603.zip/node_modules/postcss-selector-parser/",
           "packageDependencies": [
-            ["postcss-selector-parser", "npm:6.0.6"],
-            ["cssesc", "npm:3.0.0"],
+            ["postcss-selector-parser", "npm:6.1.6"],
             ["util-deprecate", "npm:1.0.2"]
           ],
           "linkType": "HARD",
@@ -33429,7 +33419,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/postcss", null],
             ["alphanum-sort", "npm:1.0.2"],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"],
+            ["postcss-selector-parser", "npm:6.1.6"],
             ["uniqs", "npm:2.0.0"]
           ],
           "packagePeers": [
@@ -37680,7 +37670,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/postcss", null],
             ["browserslist", "npm:4.16.6"],
             ["postcss", "npm:8.3.0"],
-            ["postcss-selector-parser", "npm:6.0.6"]
+            ["postcss-selector-parser", "npm:6.1.6"]
           ],
           "packagePeers": [
             "@types/postcss",
