@@ -25780,9 +25780,11 @@ typescript@^4.4.2:
   linkType: hard
 
 "ua-parser-js@npm:^0.7.18":
-  version: 0.7.19
-  resolution: "ua-parser-js@npm:0.7.19"
-  checksum: 6122d39209c5533d318997752a65b0f571427639dda61f06db257c93378a454a7e120c1d4b417a28ed1a191bbe984931cf948a1da3132d5e07cffc76fac228d0
+  version: 0.7.42
+  resolution: "ua-parser-js@npm:0.7.42"
+  bin:
+    ua-parser-js: script/cli.js
+  checksum: 2739d636b567ccee904d3d25b64a41e0460cafbd380fa764a4e43d53e643a92f7ed8502ea8ea0c4460ca2a55bb4485433fc8e643dbee9dfd43312c3d37acb3c0
   languageName: node
   linkType: hard
 

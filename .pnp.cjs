@@ -22594,7 +22594,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["object-assign", "npm:4.1.1"],
             ["promise", "npm:7.3.1"],
             ["setimmediate", "npm:1.0.5"],
-            ["ua-parser-js", "npm:0.7.19"]
+            ["ua-parser-js", "npm:0.7.42"]
           ],
           "linkType": "HARD",
         }]
@@ -39211,10 +39211,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["ua-parser-js", [
-        ["npm:0.7.19", {
-          "packageLocation": "./.yarn/cache/ua-parser-js-npm-0.7.19-3fa7f28c04-6122d39209.zip/node_modules/ua-parser-js/",
+        ["npm:0.7.42", {
+          "packageLocation": "./.yarn/cache/ua-parser-js-npm-0.7.42-35daace16c-2739d636b5.zip/node_modules/ua-parser-js/",
           "packageDependencies": [
-            ["ua-parser-js", "npm:0.7.19"]
+            ["ua-parser-js", "npm:0.7.42"]
           ],
           "linkType": "HARD",
         }]
